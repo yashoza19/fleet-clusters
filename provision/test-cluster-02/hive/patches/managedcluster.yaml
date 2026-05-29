@@ -1,0 +1,15 @@
+- op: replace
+  path: /metadata/name
+  value: test-cluster-02
+- op: add
+  path: /metadata/labels/tier
+  value: ai
+- op: add
+  path: /metadata/labels/environment
+  value: development
+- op: add
+  path: /metadata/labels/name
+  value: test-cluster-02
+- op: add
+  path: /metadata/labels/region
+  value: us-east-1

@@ -1,0 +1,12 @@
+- op: replace
+  path: /metadata/name
+  value: test-cluster-02
+- op: replace
+  path: /metadata/namespace
+  value: test-cluster-02
+- op: replace
+  path: /spec/clusterName
+  value: test-cluster-02
+- op: replace
+  path: /spec/clusterNamespace
+  value: test-cluster-02
